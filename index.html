@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Projects Navigation</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --card-bg: #fff;
+            --card-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            --primary-color: #4a90e2;
+            --hover-color: #357abd;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #121212;
+                --text-color: #f4f7f6;
+                --card-bg: #1e1e1e;
+                --card-shadow: 0 10px 30px rgba(0,0,0,0.5);
+                --primary-color: #64b5f6;
+                --hover-color: #90caf9;
+            }
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        header {
+            margin-top: 80px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #888;
+            margin-top: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            width: 90%;
+            max-width: 1000px;
+            padding-bottom: 80px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: var(--card-shadow);
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background-color: var(--primary-color);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+        }
+
+        .card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card h2 {
+            margin: 0 0 10px 0;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.5;
+            opacity: 0.8;
+            flex-grow: 1;
+        }
+
+        .card .icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        /* New project placeholder styling */
+        .card.new-project {
+            border: 2px dashed #ccc;
+            background-color: transparent;
+            box-shadow: none;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            opacity: 0.6;
+        }
+
+        .card.new-project:hover {
+            opacity: 1;
+            border-color: var(--primary-color);
+            background-color: rgba(74, 144, 226, 0.05);
+        }
+
+        .card.new-project::before {
+            display: none;
+        }
+
+        .card.new-project .icon {
+            font-size: 3rem;
+            color: #ccc;
+        }
+
+        .card.new-project:hover .icon {
+            color: var(--primary-color);
+        }
+
+    </style>
+    <!-- 引入 Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>My Projects</h1>
+        <p>網站作品集導航頁</p>
+    </header>
+
+    <div class="grid">
+        <!-- 專案 1: NAVI-PPT -->
+        <a href="./ppt/index.html" class="card">
+            <div class="icon">📊</div>
+            <h2>NAVI-PPT</h2>
+            <p>橫向翻頁網頁 PPT 專案展示。</p>
+        </a>
+
+        <!-- 未來可以繼續在這裡新增更多專案 -->
+        <a href="#" class="card new-project" onclick="alert('請在 index.html 的 .grid 區塊中新增新的專案連結！'); return false;">
+            <div class="icon">+</div>
+            <h2>新增專案</h2>
+            <p>將新專案資料夾放入，並在此頁面加入連結</p>
+        </a>
+    </div>
+
+</body>
+</html>

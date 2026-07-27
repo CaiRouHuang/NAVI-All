@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <style>
+      :root {
+        --ink: #1F1F1F;
+        --accent: #002FA7;
+        --paper: #FFFFFF;
+        --text-helper: #8E8E8E;
+        --border-subtle: #E0E0E0;
+        --bg-light: #F5F5F5;
+        --sans-zh: "PingFang TC", "Helvetica Neue", sans-serif;
+        --mono: "SF Mono", monospace;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1F1F1F" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#002FA7" />
+    </marker>
+  </defs>
+
+  <!-- Background grid for Swiss aesthetic -->
+  <g stroke="#E0E0E0" stroke-width="1" stroke-dasharray="2 4">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="250" x2="800" y2="250" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="150" y1="0" x2="150" y2="500" />
+    <line x1="650" y1="0" x2="650" y2="500" />
+  </g>
+
+  <!-- Phase 0-2 (Left Column) -->
+  <g transform="translate(50, 50)">
+    <!-- Phase 0 -->
+    <rect x="0" y="0" width="200" height="60" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2" rx="4"/>
+    <rect x="0" y="0" width="8" height="60" fill="#1F1F1F" rx="4"/>
+    <text x="20" y="24" font-family="'SF Mono', monospace" font-size="12" fill="#8E8E8E">PHASE 0</text>
+    <text x="20" y="46" font-family="'PingFang TC', sans-serif" font-size="16" font-weight="500" fill="#1F1F1F">任務指派</text>
+    
+    <line x1="100" y1="60" x2="100" y2="100" stroke="#1F1F1F" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Phase 1 -->
+    <rect x="0" y="100" width="200" height="60" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2" rx="4"/>
+    <rect x="0" y="100" width="8" height="60" fill="#1F1F1F" rx="4"/>
+    <text x="20" y="124" font-family="'SF Mono', monospace" font-size="12" fill="#8E8E8E">PHASE 1</text>
+    <text x="20" y="146" font-family="'PingFang TC', sans-serif" font-size="16" font-weight="500" fill="#1F1F1F">撰寫 Design Brief</text>
+
+    <line x1="100" y1="160" x2="100" y2="200" stroke="#1F1F1F" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Phase 2 -->
+    <rect x="0" y="200" width="200" height="60" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2" rx="4"/>
+    <rect x="0" y="200" width="8" height="60" fill="#1F1F1F" rx="4"/>
+    <text x="20" y="224" font-family="'SF Mono', monospace" font-size="12" fill="#8E8E8E">PHASE 2</text>
+    <text x="20" y="246" font-family="'PingFang TC', sans-serif" font-size="16" font-weight="500" fill="#1F1F1F">AI 分析與萃取檢查點</text>
+  </g>
+
+  <!-- Connecting Line to Loop -->
+  <path d="M 250 280 L 320 280" fill="none" stroke="#1F1F1F" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Loop Area (Middle Column) -->
+  <g transform="translate(330, 20)">
+    <!-- Loop bounding box -->
+    <rect x="0" y="0" width="240" height="380" fill="rgba(0,47,167,0.02)" stroke="#002FA7" stroke-width="2" stroke-dasharray="8 8" rx="12"/>
+    <text x="120" y="30" font-family="'SF Mono', monospace" font-size="14" font-weight="bold" fill="#002FA7" text-anchor="middle" letter-spacing="2">3X ITERATION LOOP</text>
+    
+    <!-- Phase 3 -->
+    <rect x="20" y="60" width="200" height="60" fill="#FFFFFF" stroke="#002FA7" stroke-width="2" rx="4"/>
+    <rect x="20" y="60" width="8" height="60" fill="#002FA7" rx="4"/>
+    <text x="40" y="84" font-family="'SF Mono', monospace" font-size="12" fill="#002FA7">PHASE 3</text>
+    <text x="40" y="106" font-family="'PingFang TC', sans-serif" font-size="16" font-weight="500" fill="#1F1F1F">實作原型 (畫面+程式碼)</text>
+
+    <line x1="120" y1="120" x2="120" y2="160" stroke="#002FA7" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+    <!-- Phase 4 -->
+    <rect x="20" y="160" width="200" height="60" fill="#FFFFFF" stroke="#002FA7" stroke-width="2" rx="4"/>
+    <rect x="20" y="160" width="8" height="60" fill="#002FA7" rx="4"/>
+    <text x="40" y="184" font-family="'SF Mono', monospace" font-size="12" fill="#002FA7">PHASE 4</text>
+    <text x="40" y="206" font-family="'PingFang TC', sans-serif" font-size="16" font-weight="500" fill="#1F1F1F">AI 跨模態評估 (回饋)</text>
+
+    <line x1="120" y1="220" x2="120" y2="260" stroke="#002FA7" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+    <!-- Phase 5 -->
+    <rect x="20" y="260" width="200" height="60" fill="#FFFFFF" stroke="#002FA7" stroke-width="2" rx="4"/>
+    <rect x="20" y="260" width="8" height="60" fill="#002FA7" rx="4"/>
+    <text x="40" y="284" font-family="'SF Mono', monospace" font-size="12" fill="#002FA7">PHASE 5</text>
+    <text x="40" y="306" font-family="'PingFang TC', sans-serif" font-size="16" font-weight="500" fill="#1F1F1F">閱讀回饋 → 下一輪迭代</text>
+
+    <!-- Loop Arrow -->
+    <path d="M 20 290 Q -40 290 -40 190 T 10 90" fill="none" stroke="#002FA7" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrow-blue)"/>
+  </g>
+
+  <!-- Connecting Line from Loop to Phase 6 -->
+  <path d="M 570 280 L 630 280" fill="none" stroke="#1F1F1F" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Phase 6 (Right Column) -->
+  <g transform="translate(640, 250)">
+    <!-- Phase 6 -->
+    <rect x="0" y="0" width="150" height="60" fill="#FFFFFF" stroke="#1F1F1F" stroke-width="2" rx="4"/>
+    <rect x="0" y="0" width="8" height="60" fill="#1F1F1F" rx="4"/>
+    <text x="20" y="24" font-family="'SF Mono', monospace" font-size="12" fill="#8E8E8E">PHASE 6</text>
+    <text x="20" y="46" font-family="'PingFang TC', sans-serif" font-size="16" font-weight="500" fill="#1F1F1F">最終評估與問卷</text>
+  </g>
+</svg>

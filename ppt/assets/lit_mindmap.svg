@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="6" stdDeviation="5" flood-color="#0a0a0a" flood-opacity="0.08"/>
+    </filter>
+    <filter id="shadow-light" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="1" dy="3" stdDeviation="3" flood-color="#002FA7" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" fill="#fafaf8"/>
+
+  <!-- =========================== CENTER (NAVI) =========================== -->
+  <rect x="500" y="340" width="200" height="80" rx="10" fill="#002FA7" filter="url(#shadow)"/>
+  <text x="600" y="375" font-family="'JetBrains Mono',monospace" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">NAVI SYSTEM</text>
+  <text x="600" y="400" font-family="'PingFang SC',sans-serif" font-size="16" fill="#aec6ff" text-anchor="middle">目標導向 AI 驗證框架</text>
+
+  <!-- =========================== L1 CATEGORIES (The "Why, How, What") =========================== -->
+
+  <!-- L1: Problem Context (Left) -->
+  <path d="M 500 380 L 360 380" stroke="#002FA7" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+  <rect x="180" y="350" width="180" height="60" rx="6" fill="#eef2ff" stroke="#002FA7" stroke-width="2" filter="url(#shadow-light)"/>
+  <text x="270" y="378" font-family="'PingFang SC',sans-serif" font-size="18" font-weight="600" fill="#002FA7" text-anchor="middle">問題背景</text>
+  <text x="270" y="398" font-family="'PingFang SC',sans-serif" font-size="13" fill="#525252" text-anchor="middle">傳統設計流程的黑盒與瓶頸</text>
+
+  <!-- L1: Technical Approach (Top Right) -->
+  <path d="M 600 340 L 600 240 L 700 240" stroke="#002FA7" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+  <rect x="700" y="210" width="180" height="60" rx="6" fill="#eef2ff" stroke="#002FA7" stroke-width="2" filter="url(#shadow-light)"/>
+  <text x="790" y="238" font-family="'PingFang SC',sans-serif" font-size="18" font-weight="600" fill="#002FA7" text-anchor="middle">技術解法</text>
+  <text x="790" y="258" font-family="'PingFang SC',sans-serif" font-size="13" fill="#525252" text-anchor="middle">多模態 AI 與代理式工作流</text>
+
+  <!-- L1: Theoretical Framework (Bottom Right) -->
+  <path d="M 600 420 L 600 520 L 700 520" stroke="#002FA7" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+  <rect x="700" y="490" width="180" height="60" rx="6" fill="#eef2ff" stroke="#002FA7" stroke-width="2" filter="url(#shadow-light)"/>
+  <text x="790" y="518" font-family="'PingFang SC',sans-serif" font-size="18" font-weight="600" fill="#002FA7" text-anchor="middle">回饋框架</text>
+  <text x="790" y="538" font-family="'PingFang SC',sans-serif" font-size="13" fill="#525252" text-anchor="middle">結構化回饋的理論基礎</text>
+
+
+  <!-- =========================== L2 SUB-CATEGORIES & L3 LITERATURE =========================== -->
+
+  <!-- ======= 1. PROBLEM CONTEXT (Left branch) ======= -->
+  <path d="M 270 350 L 270 200 L 210 200" stroke="#737373" stroke-width="2" fill="none"/>
+  <path d="M 270 410 L 270 560 L 210 560" stroke="#737373" stroke-width="2" fill="none"/>
+
+  <!-- Problem 1: Designer Cognitive Limits -->
+  <rect x="-10" y="150" width="220" height="100" rx="6" fill="#fff" stroke="#737373" stroke-width="2" filter="url(#shadow)"/>
+  <text x="100" y="175" font-family="'PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#0a0a0a" text-anchor="middle">設計師的認知限制</text>
+  <line x1="10" y1="185" x2="190" y2="185" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <text x="10" y="205" font-family="'JetBrains Mono',monospace" font-size="13" fill="#0a0a0a">Schön (1983)</text>
+  <text x="10" y="222" font-family="'PingFang SC',sans-serif" font-size="14" fill="#525252">隱性知識難以跨越迭代傳遞</text>
+  
+  <text x="10" y="240" font-family="'JetBrains Mono',monospace" font-size="13" fill="#0a0a0a">Hallihan &amp; Shu (2013)</text>
+  <text x="10" y="257" font-family="'PingFang SC',sans-serif" font-size="14" fill="#525252">迭代中的確認偏誤(Confirmation Bias)</text>
+
+
+  <!-- Problem 2: Document Dilemmas -->
+  <rect x="-10" y="510" width="220" height="100" rx="6" fill="#fff" stroke="#737373" stroke-width="2" filter="url(#shadow)"/>
+  <text x="100" y="535" font-family="'PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#0a0a0a" text-anchor="middle">傳統文件工具的困境</text>
+  <line x1="10" y1="545" x2="190" y2="545" stroke="#e0e0e0" stroke-width="1"/>
+  
+  <text x="10" y="565" font-family="'JetBrains Mono',monospace" font-size="13" fill="#0a0a0a">Brown (2011)</text>
+  <text x="10" y="582" font-family="'PingFang SC',sans-serif" font-size="14" fill="#525252">Design Brief 缺乏強制性與追蹤性</text>
+  
+  <text x="10" y="600" font-family="'JetBrains Mono',monospace" font-size="13" fill="#0a0a0a">Burge &amp; Bracewell (2008)</text>
+  <text x="10" y="617" font-family="'PingFang SC',sans-serif" font-size="14" fill="#525252">設計記錄(Design Rationale)負擔過高</text>
+
+
+  <!-- ======= 2. TECHNICAL APPROACH (Top Right branch) ======= -->
+  <path d="M 880 240 L 930 240 L 930 90 L 960 90" stroke="#737373" stroke-width="2" fill="none"/>
+  <path d="M 880 240 L 930 240 L 930 220 L 960 220" stroke="#737373" stroke-width="2" fill="none"/>
+  <path d="M 880 240 L 930 240 L 930 350 L 960 350" stroke="#737373" stroke-width="2" fill="none"/>
+
+  <!-- Tech 1: Prompt Chaining -->
+  <rect x="960" y="50" width="230" height="80" rx="6" fill="#fff" stroke="#737373" stroke-width="2" filter="url(#shadow)"/>
+  <text x="1075" y="75" font-family="'PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#0a0a0a" text-anchor="middle">代理式工作流架構</text>
+  <line x1="970" y1="85" x2="1180" y2="85" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="970" y="105" font-family="'JetBrains Mono',monospace" font-size="13" fill="#0a0a0a">Anthropic (2024)</text>
+  <text x="970" y="122" font-family="'PingFang SC',sans-serif" font-size="14" fill="#525252">提示鏈(Prompt Chaining)與脈絡工程</text>
+
+  <!-- Tech 2: MLLM as Judge -->
+  <rect x="960" y="180" width="230" height="80" rx="6" fill="#fff" stroke="#737373" stroke-width="2" filter="url(#shadow)"/>
+  <text x="1075" y="205" font-family="'PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#0a0a0a" text-anchor="middle">MLLM 視覺評判潛力</text>
+  <line x1="970" y1="215" x2="1180" y2="215" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="970" y="235" font-family="'JetBrains Mono',monospace" font-size="13" fill="#0a0a0a">Luera et al. (2025)</text>
+  <text x="970" y="252" font-family="'PingFang SC',sans-serif" font-size="14" fill="#525252">MLLM 作為介面裁判，非視覺屬性需代碼</text>
+
+  <!-- Tech 3: UICrit (KEY PAPER) -->
+  <rect x="960" y="310" width="230" height="80" rx="6" fill="#fff" stroke="#002FA7" stroke-width="2.5" filter="url(#shadow)"/>
+  <text x="1075" y="335" font-family="'PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#002FA7" text-anchor="middle">兩段式評估策略</text>
+  <line x1="970" y1="345" x2="1180" y2="345" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="970" y="365" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="700" fill="#002FA7">★ Duan et al. (2024)</text>
+  <text x="970" y="382" font-family="'PingFang SC',sans-serif" font-size="14" fill="#0a0a0a">UICrit：意圖特徵抽樣與兩段式提示鏈</text>
+
+
+  <!-- ======= 3. THEORETICAL FRAMEWORK (Bottom Right branch) ======= -->
+  <path d="M 880 520 L 960 520" stroke="#737373" stroke-width="2" fill="none"/>
+
+  <!-- Theory 1: Sadler Feedback -->
+  <rect x="960" y="480" width="230" height="80" rx="6" fill="#fff" stroke="#737373" stroke-width="2" filter="url(#shadow)"/>
+  <text x="1075" y="505" font-family="'PingFang SC',sans-serif" font-size="15" font-weight="600" fill="#0a0a0a" text-anchor="middle">有效回饋循環</text>
+  <line x1="970" y1="515" x2="1180" y2="515" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="970" y="535" font-family="'JetBrains Mono',monospace" font-size="13" fill="#0a0a0a">Sadler (1989)</text>
+  <text x="970" y="552" font-family="'PingFang SC',sans-serif" font-size="14" fill="#525252">Feed Up (標準) / Back (落差) / Forward</text>
+
+  <!-- Title annotation -->
+  <text x="600" y="720" font-family="'PingFang SC',sans-serif" font-size="18" font-weight="500" fill="#737373" text-anchor="middle" letter-spacing="0.1em">文獻概念地圖 (Theoretical Grounding &amp; Literature Map)</text>
+</svg>
